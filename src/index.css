@@ -1,0 +1,91 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    background-color: #EFECE6;
+    color: #1A1A1A;
+    font-family: 'Inter', sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-serif-heading {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .font-mono-code {
+    font-family: 'Space Mono', monospace;
+  }
+}
+
+/* Fine grid line utility */
+.grid-border-t {
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.grid-border-b {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.grid-border-r {
+  border-right: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.grid-border-l {
+  border-left: 1px solid rgba(0, 0, 0, 0.12);
+}
+
+.dark-grid-border-t {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark-grid-border-b {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark-grid-border-r {
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dark-grid-border-l {
+  border-left: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Text underline animation */
+.hover-link {
+  position: relative;
+  display: inline-block;
+}
+
+.hover-link::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  transform: scaleX(0);
+  height: 1px;
+  bottom: -2px;
+  left: 0;
+  background-color: currentColor;
+  transform-origin: bottom right;
+  transition: transform 0.25s ease-out;
+}
+
+.hover-link:hover::after {
+  transform: scaleX(1);
+  transform-origin: bottom left;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #EFECE6;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C84C32;
+  border-radius: 4px;
+}
